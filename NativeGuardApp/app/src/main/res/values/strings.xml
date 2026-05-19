@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">NativeGuardApp</string>
+    <string name="security_status_pending">Checking native environment...</string>
+    <string name="security_status_ok">Environment check passed</string>
+    <string name="security_status_warning">Native environment looks suspicious</string>
+    <string name="native_greeting_pending">Native greeting pending</string>
+    <string name="native_output_blocked">Native demo output blocked</string>
+    <string name="factorial_pending">Factorial result pending</string>
+    <string name="factorial_output_blocked">Factorial demo blocked</string>
+    <string name="factorial_result_format">Factorial(%1$d) = %2$d</string>
+</resources>
