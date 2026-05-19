@@ -358,6 +358,3 @@ Ce laboratoire constitue une excellente introduction pratique au développement 
 
 ---
 
-# Auteur
-
-**Hiba Lahrouf**
